@@ -1,4 +1,4 @@
 streamlit
-sklearn==0.24.2
+sklearn
 pandas
 numpy
